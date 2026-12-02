@@ -1,157 +1,177 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Tzu-Yao Huang",
+    "label": "Fluid Dynamicist",
     "image": "",
-    "email": "albert@einstein.de",
-    "phone": "(912) 123-4567",
-    "url": "https://alshedivat.github.io/al-folio/",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "T.-.Y.Huang@TUDelft.nl",
+    "url": "https://tzuyaohuang.github.io/",
+    "summary": "PhD candidate at TU Delft developing sharp, robust, and physics-preserving numerical methods for turbulent multiphase flows, with applications in maritime hydrodynamics.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "address": "Leeghwaterstraat 17",
+      "postalCode": "2628CA",
+      "city": "Delft",
+      "countryCode": "NL",
+      "region": "Zuid-Holland"
     },
     "profiles": [
       {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
+        "network": "GitHub",
+        "username": "TzuYaoHuang",
+        "url": "https://github.com/TzuYaoHuang"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "32z2U5IAAAAJ",
+        "url": "https://scholar.google.com/citations?user=32z2U5IAAAAJ"
+      },
+      {
+        "network": "ORCID",
+        "username": "0000-0002-8043-6482",
+        "url": "https://orcid.org/0000-0002-8043-6482"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "tzuyaohuang",
+        "url": "https://www.linkedin.com/in/tzuyaohuang/"
       }
     ]
   },
-  "work": [
-    {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "url": "https://example.com",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity"]
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "url": "https://example.com",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
-    }
-  ],
   "education": [
     {
-      "institution": "University of Zurich, Zurich, Switzerland",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Software Development",
+      "institution": "Delft University of Technology",
+      "location": "Delft, the Netherlands",
+      "url": "https://www.tudelft.nl/staff/t.-.y.huang/",
+      "area": "Faculty of Mechanical Engineering",
       "studyType": "PhD",
-      "startDate": "1905-01-01",
-      "endDate": "1905-01-01",
-      "score": "10",
-      "courses": ["Theory of Relativity"]
+      "startDate": "2023-03-01",
+      "endDate": "2027-03-01",
+      "courses": [
+        "Developing InterfaceAdvection.jl, a sharp, robust, and consistent incompressible multiphase flow solver built on WaterLily.jl",
+        "Consistent numerical schemes and large-eddy interface simulation",
+        "Supervisor: Prof. Gabriel D. Weymouth",
+        "Teaching assistant, Hydromechanica (MT2461), 2025",
+        "Guest lecturer on volume-of-fluid methods, Numerical Ship Hydromechanics (MT44025), 2024 and 2025"
+      ]
+    },
+    {
+      "institution": "Delft University of Technology",
+      "location": "Delft, the Netherlands",
+      "url": "https://resolver.tudelft.nl/uuid:ab7a9147-2e58-460d-b5b3-d8741db52223",
+      "area": "Marine Technology, Ship Hydromechanics",
+      "studyType": "MSc",
+      "startDate": "2020-08-31",
+      "endDate": "2022-08-31",
+      "courses": [
+        "Thesis: Numerical investigation of bubble entrapment with tip vortex via an Eulerian-Lagrangian approach",
+        "Carried out in collaboration with MARIN, with Dr. Artur K. Lidtke"
+      ]
+    },
+    {
+      "institution": "National Taiwan University",
+      "location": "Taipei, Taiwan",
+      "url": "https://www.esoe.ntu.edu.tw/",
+      "area": "Engineering Science and Ocean Engineering",
+      "studyType": "BSc",
+      "startDate": "2015-09-01",
+      "endDate": "2019-06-30",
+      "courses": []
+    }
+  ],
+  "work": [
+    {
+      "name": "National Taiwan University",
+      "position": "Research Assistant",
+      "location": "Taipei, Taiwan",
+      "url": "https://www.esoe.ntu.edu.tw/",
+      "startDate": "2020-01-01",
+      "endDate": "2020-08-13",
+      "summary": "Two-phase flow and marine hydrodynamics modeling, Department of Engineering Science and Ocean Engineering.",
+      "highlights": [
+        "Ship wave analysis",
+        "Ducted marine propeller modeling",
+        "Ship diffraction analysis",
+        "Flood-control pumping stations"
+      ]
     }
   ],
   "awards": [
     {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-location-dot"
-    },
-    {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-envelope"
-    },
-    {
-      "name": "Quantum Cryptography",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-hashtag"
-    },
-    {
-      "name": "Quantum Communication",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-calendar"
-    },
-    {
-      "name": "Quantum Teleportation",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-clipboard-check"
+      "title": "Best Speaker Award",
+      "date": "2024-05",
+      "awarder": "Burgers Symposium 2024, J.M. Burgerscentrum",
+      "url": "",
+      "summary": "Characterizing Numerical Surface Tension in the Conservative Volume-of-fluid Method"
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrody/namik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "Scaling WaterLily.jl with MPI and an improved geometric multigrid solver",
+      "publisher": "B. Font, M. Lauber, T.-Y. Huang, G. D. Weymouth. arXiv preprint arXiv:2607.07687",
+      "releaseDate": "2026-07",
+      "url": "https://arxiv.org/abs/2607.07687",
+      "summary": ""
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "Sharp-interface Simulations of Energetic Multiphase Flows with Large Density and Viscosity Ratios",
+      "publisher": "T.-Y. Huang, N. Valle, A. K. Lidtke, K. Hendrickson, G. D. Weymouth. Proceedings of the 36th Symposium on Naval Hydrodynamics",
+      "releaseDate": "2026-06",
+      "url": "https://arxiv.org/abs/2606.02467",
+      "summary": ""
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "The roles of individual force components on the capture mechanism of bubbles around a vortical flow",
+      "publisher": "T.-Y. Huang, A. K. Lidtke, R. Stigter, M. X. van Rijsbergen, T. J. C. van Terwisga. Applied Ocean Research 151, 104154",
+      "releaseDate": "2024",
+      "url": "https://doi.org/10.1016/j.apor.2024.104154",
+      "summary": ""
+    },
+    {
+      "name": "Numerical investigation of bubble entrapment with tip vortex via an Eulerian-Lagrangian approach",
+      "publisher": "T.-Y. Huang. MSc thesis, Delft University of Technology",
+      "releaseDate": "2022-08",
+      "url": "https://resolver.tudelft.nl/uuid:ab7a9147-2e58-460d-b5b3-d8741db52223",
+      "summary": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "InterfaceAdvection.jl",
+      "summary": "A sharp, robust, and consistent multiphase flow solver based on WaterLily.jl (lead developer).",
+      "highlights": [],
+      "startDate": "2024-09-01",
+      "url": "https://github.com/TzuYaoHuang/InterfaceAdvection.jl"
+    },
+    {
+      "name": "WaterLily.jl",
+      "summary": "Fast and simple fluid simulator in Julia, running on CPUs and GPUs (contributor).",
+      "highlights": [],
+      "startDate": "2023-09-01",
+      "url": "https://github.com/WaterLily-jl/WaterLily.jl"
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
+      "name": "Programming",
+      "level": "",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Julia", "Python", "MATLAB"]
+    },
+    {
+      "name": "CFD software",
+      "level": "",
+      "icon": "fa-solid fa-water",
+      "keywords": ["WaterLily.jl", "ReFRESCO", "STAR-CCM+"]
+    },
+    {
+      "name": "Numerical methods",
+      "level": "",
+      "icon": "fa-solid fa-square-root-variable",
+      "keywords": ["Volume-of-fluid", "Consistent mass-momentum transport", "Lagrangian bubble tracking", "GPU and MPI parallel computing"]
     }
   ],
   "languages": [
     {
-      "language": "German",
+      "language": "Chinese",
       "fluency": "Native speaker",
       "icon": ""
     },
@@ -163,38 +183,9 @@
   ],
   "interests": [
     {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    },
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01",
-      "url": "https://example.com"
+      "name": "Research",
+      "icon": "fa-solid fa-flask",
+      "keywords": ["Multiphase flows", "Turbulence", "Bubbly flows and cavitation", "Breaking waves and air entrainment", "Scientific computing"]
     }
   ]
 }

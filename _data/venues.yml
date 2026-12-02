@@ -1,9 +1,8 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Badges shown next to publications, keyed by the `abbr` field in papers.bib.
+# Each entry may set `url` (badge becomes a link) and `color` (badge background).
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ApplOceanRes":
+  url: https://www.sciencedirect.com/journal/applied-ocean-research
 
-"Vision":
-  color: "#009f36"
+"arXiv":
+  url: https://arxiv.org/
