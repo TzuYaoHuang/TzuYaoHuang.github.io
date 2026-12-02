@@ -8,3 +8,19 @@
 "lidtke":
   - firstname: ["Artur K.", "A. K.", "A.K.", "Artur"]
     url: https://github.com/UnnamedMoose
+
+"valle":
+  - firstname: ["Nicolas", "Nicolás", "N."]
+    url: https://nvalle.com/
+
+"hendrickson":
+  - firstname: ["Kelli", "Kelli L.", "K. L.", "K.L.", "K."]
+    url: https://tarheels.live/drkh/
+
+"font":
+  - firstname: ["Bernat", "B."]
+    url: https://b-fg.github.io/
+
+"lauber":
+  - firstname: ["Marin", "M."]
+    url: https://marinlauber.github.io/

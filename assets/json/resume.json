@@ -40,14 +40,17 @@
     {
       "institution": "Delft University of Technology",
       "location": "Delft, the Netherlands",
-      "url": "https://www.tudelft.nl/en/3me",
+      "url": "https://www.tudelft.nl/staff/t.-.y.huang/",
       "area": "Faculty of Mechanical Engineering",
       "studyType": "PhD",
       "startDate": "2023-03-01",
       "endDate": "2027-03-01",
       "courses": [
-        "Sharp, robust, and consistent simulation of turbulent multiphase flows",
-        "Supervisor: Prof. Gabriel D. Weymouth"
+        "Developing InterfaceAdvection.jl, a sharp, robust, and consistent incompressible multiphase flow solver built on WaterLily.jl",
+        "Consistent numerical schemes and large-eddy interface simulation",
+        "Supervisor: Prof. Gabriel D. Weymouth",
+        "Teaching assistant, Hydromechanica (MT2461), 2025",
+        "Guest lecturer on volume-of-fluid methods, Numerical Ship Hydromechanics (MT44025), 2024 and 2025"
       ]
     },
     {
@@ -76,29 +79,19 @@
   ],
   "work": [
     {
-      "name": "Delft University of Technology",
-      "position": "PhD Candidate",
-      "location": "Delft, the Netherlands",
-      "url": "https://www.tudelft.nl/staff/t.-.y.huang/",
-      "startDate": "2023-03-01",
-      "endDate": "2027-03-01",
-      "summary": "Developing InterfaceAdvection.jl, a sharp, robust, and consistent incompressible multiphase flow solver built on WaterLily.jl.",
-      "highlights": [
-        "Consistent numerical schemes",
-        "Large-eddy interface simulation",
-        "Teaching assistant, Hydromechanica (MT2461), 2025",
-        "Guest lecturer on volume-of-fluid methods, Numerical Ship Hydromechanics (MT44025), 2024 and 2025"
-      ]
-    },
-    {
       "name": "National Taiwan University",
       "position": "Research Assistant",
       "location": "Taipei, Taiwan",
       "url": "https://www.esoe.ntu.edu.tw/",
       "startDate": "2020-01-01",
       "endDate": "2020-08-13",
-      "summary": "Department of Engineering Science and Ocean Engineering.",
-      "highlights": []
+      "summary": "Two-phase flow and marine hydrodynamics modeling, Department of Engineering Science and Ocean Engineering.",
+      "highlights": [
+        "Ship wave analysis",
+        "Ducted marine propeller modeling",
+        "Ship diffraction analysis",
+        "Flood-control pumping stations"
+      ]
     }
   ],
   "awards": [
@@ -152,6 +145,7 @@
       "name": "WaterLily.jl",
       "summary": "Fast and simple fluid simulator in Julia, running on CPUs and GPUs (contributor).",
       "highlights": [],
+      "startDate": "2023-09-01",
       "url": "https://github.com/WaterLily-jl/WaterLily.jl"
     }
   ],

@@ -27,10 +27,17 @@ back_to_top: true # set to false to disable the back to top button
 # -----------------------------------------------------------------------------
 
 # repo color theme
+# GitHub stats and repo cards. The public github-readme-stats.vercel.app instance has been shut down;
+# GitHub Stats Extended is its maintained successor (https://github.com/stats-organization/github-stats-extended)
+repo_stats_host: https://github-stats-extended.vercel.app
 repo_theme_light: default # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_theme_dark: dark # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_trophies:
   enabled: true
+  # The public github-profile-trophy.vercel.app instance is disabled. This is a volunteer mirror; if it goes down,
+  # swap in another from https://github.com/ryo-ma/github-profile-trophy#load-balancing-endpoints
+  host: https://github-trophy-jagratadeb.vercel.app
+  titles: Commits,PullRequest,Issues,Repositories,Stars,Followers # which trophies to show (leave empty for all)
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
