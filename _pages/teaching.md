@@ -16,6 +16,11 @@ I make some exercises out of [CD Hovercraft](https://www.youtube.com/watch?v=A4P
 I also run [some cool simulation](https://github.com/TzuYaoHuang/FallingAxisymmetricObject) to explain the effect of the shape on drag coefficients
 <iframe width="560" height="315" src="https://www.youtube.com/embed/zvbs63yDzLs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+Tutorial slides (interactive, open in the browser):
+- [Ch. 2: Conservation of mass and Bernoulli](https://tzuyaohuang.github.io/Hydrodynamica-TA-Bernoulli/): control-volume mass balance and Bernoulli's equation, applied to a water clock and an inverted-balloon CD hovercraft.
+- [Ch. 5: Boundary layer and drag](https://tzuyaohuang.github.io/Hydromechanica-Drag-TA/): boundary-layer thicknesses, friction and pressure drag, and d'Alembert's paradox, illustrated with falling-body simulations, an underwater robot, and the Dyson fan.
+- [Ch. 6: Water waves](https://tzuyaohuang.github.io/Hydromechanica-Waves-TA/): dispersion, group velocity, and wave energy, leading to Kelvin wakes, wave drag, and ducklings riding their mother's waves.
+
 
 
 #### Numerical Ship Hydromechanics (MT44025)
