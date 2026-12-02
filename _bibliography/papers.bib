@@ -1,19 +1,65 @@
 ---
 ---
 
+@inproceedings{huang2026sharp,
+  title         = {Sharp-interface Simulations of Energetic Multiphase Flows with Large Density and Viscosity Ratios},
+  author        = {Tzu-Yao Huang and Nicolas Valle and Artur K. Lidtke and Kelli Hendrickson and Gabriel D. Weymouth},
+  booktitle     = {Proceedings of the 36th Symposium on Naval Hydrodynamics},
+  year          = {2026},
+  eprint        = {2606.02467},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.flu-dyn},
+  abbr          = {SNH},
+  arxiv         = {2606.02467},
+  code          = {https://github.com/TzuYaoHuang/InterfaceAdvection.jl},
+  selected      = {true},
+  bibtex_show   = {true},
+  abstract      = {Flows with high density ratios, such as wave breaking and air entrainment in maritime applications, remain challenging to simulate due to their energetic and strongly nonlinear nature. In such regimes, maintaining numerical robustness is difficult when using the commonly adopted velocity-based formulation. The Consistent Mass-Momentum (CMOM) transport framework improves numerical robustness by enforcing fundamental physical properties, most notably momentum conservation and semi-discrete energy-conserving. However, CMOM replaces the advection of a continuous velocity field with that of a discontinuous momentum field. When combined with sharp interface methods, this leads to severe momentum shocks, for which conventional shock-capturing schemes are ineffective. To reconcile physical fidelity with numerical robustness, this work proposes a Synchronized Donor-Region of Momentum fluxes (SynDRoM) that enforces monotonicity of the transported velocity field. The resulting algorithm effectively eliminates spurious velocity oscillations without sacrificing physical fidelity, as demonstrated through scalar transport and interfacial shear instability test cases. Beyond difficulties from large density ratio, improper estimation of viscosity in the vicinity of the interface can introduce numerical instabilities at finite time steps, thereby undermining overall robustness. To address this issue, a viscosity limiter based on the bounded kinetic viscosity concept is introduced and validated using a gravity-driven plane shear flow. Finally, a breaking wave simulation is performed to assess the combined performance of the proposed physics-preserving numerical schemes for multiphase flows.}
+}
+
+@article{font2026scaling,
+  title         = {Scaling {WaterLily.jl} with {MPI} and an improved geometric multigrid solver},
+  author        = {Bernat Font and Marin Lauber and Tzu-Yao Huang and Gabriel D. Weymouth},
+  journal       = {arXiv preprint arXiv:2607.07687},
+  year          = {2026},
+  eprint        = {2607.07687},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.comp-ph},
+  abbr          = {arXiv},
+  arxiv         = {2607.07687},
+  code          = {https://github.com/WaterLily-jl/WaterLily.jl},
+  bibtex_show   = {true},
+  abstract      = {We present recent performance-oriented developments in WaterLily, a scale-resolving incompressible flow solver written in pure Julia that runs seamlessly on CPUs and GPUs of any vendor. Supported by the newly added MPI-based parallelism, strong-scalability tests display a near-ideal linear trend, and weak-scaling efficiency is kept above 85\% before node memory-concurrency contention dominates parallel performance. Inter-node weak scalability is sustained above 96\% with grid size up to 1 billion cells. We further benchmark improvements to the geometric multigrid Poisson solver enabled by an adaptive under-relaxed red-black Gauss-Seidel smoother together with anisotropic coarsening operators.}
+}
 
 @article{HUANG2024104154,
-title = {The roles of individual force components on the capture mechanism of bubbles around a vortical flow},
-journal = {Applied Ocean Research},
-volume = {151},
-pages = {104154},
-year = {2024},
-issn = {0141-1187},
-doi = {https://doi.org/10.1016/j.apor.2024.104154},
-url = {https://www.sciencedirect.com/science/article/pii/S014111872400275X},
-author = {Tzu-Yao Huang and Artur K. Lidtke and Rens Stigter and Martijn X. {van Rijsbergen} and Tom J.C. {van Terwisga}},
-keywords = {Lagrangian bubble tracking, Capture time analysis, Tip vortex cavitation inception},
-selected          = {true},
-abbr              = {ApplOceanRes},
-abstract = {The mechanism of bubble capture in a vortical flow is investigated using a Lagrangian bubble tracking method. The motion of bubbles and the factors influencing their movement are examined. Detailed analysis is conducted on the roles played by each force component, such as the lift, added mass, and centrifugal forces, in the bubble capture process. An interesting finding is the identification of the stabilizing effect of the azimuthal lift force on the bubble capture mechanism. Furthermore, a model for capture time based on the radial force balance is also developed, and validated with existing experimental data. These findings, including the force mechanism and capture time model, provide a foundation for understanding the bubble capture process and can potentially inform future studies on tip vortex cavitation inception such as determining the cavitation hotspot.}
+  title         = {The roles of individual force components on the capture mechanism of bubbles around a vortical flow},
+  author        = {Tzu-Yao Huang and Artur K. Lidtke and Rens Stigter and Martijn X. {van Rijsbergen} and Tom J.C. {van Terwisga}},
+  journal       = {Applied Ocean Research},
+  volume        = {151},
+  pages         = {104154},
+  year          = {2024},
+  issn          = {0141-1187},
+  doi           = {10.1016/j.apor.2024.104154},
+  url           = {https://www.sciencedirect.com/science/article/pii/S014111872400275X},
+  keywords      = {Lagrangian bubble tracking, Capture time analysis, Tip vortex cavitation inception},
+  abbr          = {ApplOceanRes},
+  selected      = {true},
+  bibtex_show   = {true},
+  abstract      = {The mechanism of bubble capture in a vortical flow is investigated using a Lagrangian bubble tracking method. The motion of bubbles and the factors influencing their movement are examined. Detailed analysis is conducted on the roles played by each force component, such as the lift, added mass, and centrifugal forces, in the bubble capture process. An interesting finding is the identification of the stabilizing effect of the azimuthal lift force on the bubble capture mechanism. Furthermore, a model for capture time based on the radial force balance is also developed, and validated with existing experimental data. These findings, including the force mechanism and capture time model, provide a foundation for understanding the bubble capture process and can potentially inform future studies on tip vortex cavitation inception such as determining the cavitation hotspot.}
+}
+
+@mastersthesis{huang2022msc,
+  title         = {Numerical investigation of bubble entrapment with tip vortex via an {Eulerian-Lagrangian} approach},
+  author        = {Tzu-Yao Huang},
+  school        = {Delft University of Technology},
+  year          = {2022},
+  month         = {aug},
+  url           = {https://resolver.tudelft.nl/uuid:ab7a9147-2e58-460d-b5b3-d8741db52223},
+  html          = {https://resolver.tudelft.nl/uuid:ab7a9147-2e58-460d-b5b3-d8741db52223},
+  pdf           = {https://repository.tudelft.nl/file/File_a3f4371a-597c-4491-8315-c77f52e76258},
+  note          = {MSc thesis, in collaboration with MARIN},
+  abbr          = {MSc},
+  bibtex_show   = {true},
+  abstract      = {Tip vortex cavitation around the marine propeller is the primary source of the underwater noises emitted by ships. Investigating the tip vortex inception is important to understand the aforementioned side effect. The water quality, highly related to the bubbles population, surrounding the tip vortex is crucial to the tip vortex cavitation inception. This research explores how bubble moves around the tip vortex and investigates its background mechanisms. A one-way coupled Lagrangian bubble tracking model is applied to the Lamb-Oseen vortex and the hydrofoil tip vortex flow field, where the tip vortex is simulated with an open-usage CFD software, ReFRESCO. A series of capture time models have been developed by exploiting the bubble force (acceleration) balance in the Lamb-Oseen vortex to identify the crucial parameters. The other aspect of the acceleration analysis reflects the role of the lift force as the system's stabilizer, which has long been ignored. In the CFD tip vortex flow simulation, the bubble population evolution is investigated from upstream to downstream. Several kinds of bubble behaviors around the tip vortex flow have been identified via the numerical simulation, and simplified models based on the bubble force analysis have been proposed in order to explain them. Mainly due to the stagnation bubble events, clustering of large bubbles has been discovered a short distance downstream of the foil tip, implying that this may be a possible hotspot for tip vortex cavitation inception. The stagnation bubble phenomenon still needs to be further investigated, particularly in terms of quantifying its dependence on various flow parameters. The results also need to be rigorously validated which has not been possible as of yet due to insufficient measurement data. Still, this research manages to explore the bubble motion around the tip vortex and their fundamental mechanism.}
 }

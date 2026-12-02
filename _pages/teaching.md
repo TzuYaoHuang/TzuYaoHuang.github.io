@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: I am passionate in teaching. Here are some of my teaching materials.
+description: I am passionate about teaching. Here are some of my teaching materials.
 nav: true
 nav_order: 6
 ---
@@ -19,7 +19,7 @@ I also run [some cool simulation](https://github.com/TzuYaoHuang/FallingAxisymme
 
 
 #### Numerical Ship Hydromechanics (MT44025)
-*TU Delft, Winter 2025, Winter 2025*  
+*TU Delft, Winter 2024, Winter 2025*  
 *Graduate numerical course on panel methods and viscous flows applied in maritime context*
 
 I gave a guest lecture on the state-of-the-art of the volume-of-fluid methods and give some demonstration on how to maintain proper mass conservation and interface sharpness. Here is the [demo on github](https://github.com/TzuYaoHuang/InterfaceAdvection.jl/tree/demo/VOF).
